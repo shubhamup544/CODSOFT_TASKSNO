@@ -21,7 +21,7 @@ A modern and responsive landing page for a fictional AI and technology company.
 
 ## Live Demo
 
-https://abhishek-071.github.io/Landing-page/
+https://shubhamup544.github.io/Landing-page/
 
 ## Author  
 Shubham Upadhyay
